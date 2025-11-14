@@ -9,7 +9,7 @@ Los requerimientos adicionales que están marcados con una estrella (⭐) serán
     - **Eliminación Física (*hard delete*),** donde el registro desaparece de la estructura.
     - **Eliminación Lógica (*soft delete*),** donde el registro se marca como eliminado pero no se quita de la estructura.
 3) **⭐️** Las tareas deben persistirse en un archivo (por ejemplo: *tareas.json*). Este archivo debe leerse o escribirse cuando sea necesario.
-4)  # ## ### Agrega la funcionalidad de ordenar las tareas por uno de los siguientes atributos:
+4) Agrega la funcionalidad de ordenar las tareas por uno de los siguientes atributos:
     - Título,
     - Fecha de Vencimiento,
     - Fecha de Creación,
