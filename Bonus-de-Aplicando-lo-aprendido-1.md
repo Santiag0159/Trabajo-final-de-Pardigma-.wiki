@@ -12,6 +12,6 @@ Menu detalles tareas:
     - 🌕🌕🌑, para el nivel Medio.
     - ★★☆, para el nivel Medio.
 Menu edicion de tareas:
-✨BONUS. Al editar una tarea, sería útil tener un atributo Última Edición que guarde la fecha en que se editó la tarea por última vez. Si la tarea no se editó nunca, ese atributo podría tener el mismo valor que la fecha de creación.
+-✨BONUS. Al editar una tarea, sería útil tener un atributo Última Edición que guarde la fecha en que se editó la tarea por última vez. Si la tarea no se editó nunca, ese atributo podría tener el mismo valor que la fecha de creación.
 Menu agregar tarea:
-Fecha de Vencimiento (BONUS)
+- Fecha de Vencimiento (BONUS)
